@@ -21,4 +21,4 @@ jobs:
       - name: Run hygiene, privacy, build, and test checks
         run: python3 scripts/ci_check.py --json
       - name: Run strict TypeScript check
-        run: bun x --package typescript@5.8.3 tsc --noEmit -p tsconfig.json
+        run: bun x typescript@5.8.3 --noEmit -p tsconfig.json
