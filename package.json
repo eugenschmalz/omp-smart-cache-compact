@@ -1,0 +1,44 @@
+{
+	"name": "omp-smart-cache-compact",
+	"version": "0.1.0",
+	"description": "Adaptive per-provider & UTC time-of-day prompt-cache survival estimator with automatic expected-token breakeven snapcompact for Oh My Pi (OMP).",
+	"license": "MIT",
+	"type": "module",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/eugenschmalz/omp-smart-cache-compact.git"
+	},
+	"homepage": "https://github.com/eugenschmalz/omp-smart-cache-compact#readme",
+	"bugs": {
+		"url": "https://github.com/eugenschmalz/omp-smart-cache-compact/issues"
+	},
+	"engines": {
+		"bun": ">=1.2.13"
+	},
+	"omp": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"pi": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"scripts": {
+		"test": "bun test",
+		"typecheck": "tsc --noEmit",
+		"ci": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/ci_check.py"
+	},
+	"keywords": [
+		"omp",
+		"oh-my-pi",
+		"pi-coding-agent",
+		"prompt-cache",
+		"compaction",
+		"snapcompact",
+		"survival-analysis",
+		"isotonic-regression",
+		"llm-cost-optimization"
+	]
+}
